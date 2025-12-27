@@ -1,0 +1,79 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #a1c4c8;
+        }
+
+        button{
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: none;
+            font-size: 18px;
+            margin: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+        
+    
+        h1{
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            font-size: 80px;
+            border-color: rgb(91, 85, 85);
+            box-sizing: content-box;
+            padding: 20px;
+            color: black;
+        }
+        #increase{background: green;color: white;}
+        #decrease{ background: red;color: white;}
+        #reset{ background: gray;color: white;}
+    </style>
+</head>
+<body>
+   <div class ="container">
+    <h1 id="counter">0</h1>
+    <div>
+        <button id="increase">Increase</button>
+        <button id="decrease">Decrease</button>
+        <button id="reset">Reset</button>
+
+        </div>
+        </div>
+
+<script>
+  let count = 0;
+
+  let counter = document.getElementById("counter");
+  let inc = document.getElementById("increase");
+  let dec = document.getElementById("decrease");
+  let reset = document.getElementById("reset");
+
+  inc.onclick = function () {
+    count = count + 1;
+    counter.innerText = count;
+  };
+
+  dec.onclick = function () {
+    count = count - 1;
+    counter.innerText = count;
+  };
+
+  reset.onclick = function () {
+    count = 0;
+    counter.innerText = count;
+  };
+</script>
